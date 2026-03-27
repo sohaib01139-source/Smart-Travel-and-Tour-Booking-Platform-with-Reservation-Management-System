@@ -1,0 +1,2 @@
+# Smart-Travel-and-Tour-Booking-Platform-with-Reservation-Management-System
+The purpose of this project is to design and develop a web-based Travel and Tour Booking platform that simplifies the process of exploring and reserving travel packages. The system will allow users to create accounts, access a catalog of tour packages, and view detailed information such as destinations, pricing, and schedules.
